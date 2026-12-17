@@ -1,0 +1,16 @@
+name: PixelRushGP
+options:
+  bundleIdPrefix: com.pixelrush
+targets:
+  PixelRushGP:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: PixelRushGP
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pixelrush.gp
+        INFOPLIST_FILE: PixelRushGP/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
